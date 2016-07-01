@@ -35,7 +35,7 @@ public async Task AuthUser()
 > if you want to test it in Console applications you can set a BreakPoint to `var code = "1234";` So application will stops there and you can change the variable to the code you have received on your telegram account and then Continue.
 Or you can save the hash in another place like file or even memery and after you get the code on your telegram account you can call `var user = await client.MakeAuth(hash, code);` and Make authentication.
 
-## Full Example for Authentication a User using TeleTurk
+## Full Example for Authentication a User
 
 ```csharp
 using System;
